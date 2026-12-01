@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #f7f5f9;
+    --surface: #ffffff;
+    --ink: #17121c;
+    --muted: #5d5666;
+    --line: #e2dde8;
+    --soft: #efeaf4;
+    --accent: #cc0070;
+    color-scheme: light;
+  }
+
+  :root[data-theme='dark'] {
+    --bg: #0d0913;
+    --surface: #16101e;
+    --ink: #f5f1f8;
+    --muted: #b4abbf;
+    --line: #2c2436;
+    --soft: #1d1626;
+    --accent: #ff4fa8;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans antialiased transition-colors duration-300 overflow-x-hidden m-0;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-medium tracking-[-0.035em] leading-[1.05];
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply w-[min(100%-clamp(32px,10vw,144px),1360px)] mx-auto;
+  }
+
+  .section-pad {
+    @apply py-[clamp(72px,10vw,140px)];
+  }
+
+  .grad-text {
+    @apply bg-siggraph-grad bg-clip-text text-transparent;
+  }
+
+  .tag-pill {
+    @apply inline-flex items-center gap-2.5 text-xs font-medium tracking-[0.12em] uppercase text-muted;
+  }
+
+  .tag-pill::before {
+    content: '';
+    @apply w-2 h-2 rounded-[2px] bg-siggraph-grad shrink-0;
+  }
+
+  .btn-base {
+    @apply inline-flex items-center gap-2.5 px-5 py-3.5 rounded-full font-semibold text-[0.95rem] border border-transparent transition-all duration-200 whitespace-nowrap;
+  }
+
+  .btn-primary {
+    @apply btn-base bg-brand-pink text-white hover:-translate-y-0.5 hover:shadow-[0_10px_30px_#e6007e55];
+  }
+
+  .btn-ghost {
+    @apply btn-base border-current hover:bg-ink hover:text-bg hover:border-ink;
+  }
+
+  .btn-light {
+    @apply btn-base bg-white text-[#17121c] hover:bg-brand-yellow hover:-translate-y-0.5;
+  }
+
+  .btn-glass {
+    @apply btn-base border-white/40 text-white bg-white/10 backdrop-blur-md hover:bg-white hover:text-[#17121c];
+  }
+
+  .chip-btn {
+    @apply inline-flex items-center justify-center h-10 px-3.5 rounded-full border border-line bg-surface text-sm font-semibold hover:border-accent transition-colors;
+  }
+}
