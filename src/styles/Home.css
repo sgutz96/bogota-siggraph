@@ -1,0 +1,71 @@
+
+/* ========================================
+   RECENT VOICES CAROUSEL
+======================================== */
+
+.voices-track {
+  --card-gap: 16px;
+
+  gap: var(--card-gap);
+  animation: voices-marquee 40s linear infinite;
+  will-change: transform;
+}
+
+/* Exactamente 5 tarjetas visibles */
+.voice-card {
+  width: calc((100vw - 120px) / 5);
+  height: 40vh;
+  min-height: 150px;
+}
+
+/* Imagen ocupa todo su contenedor */
+.voice-image {
+  width: 100%;
+  height: 55%;
+  flex-shrink: 0;
+}
+
+.voice-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Pausa al pasar el mouse */
+.group:hover .voices-track {
+  animation-play-state: paused;
+}
+
+/* Movimiento infinito */
+@keyframes voices-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .voice-card {
+    width: calc((100vw - 80px) / 3);
+  }
+}
+
+/* Móviles */
+@media (max-width: 640px) {
+  .voice-card {
+    width: calc((100vw - 48px) / 2);
+    height: 20vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voices-track {
+    animation: none;
+  }
+}

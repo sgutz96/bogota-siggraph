@@ -227,14 +227,10 @@ export default function HeroParallax() {
 
       <div className="wrap relative z-10">
         <div className="max-w-2xl space-y-6">
-          <img src="/assets/brand/logo.png" alt="" width="120" height="120" className="w-24 h-24 sm:w-28 sm:h-28 object-contain" />
-          <span className="tag-pill text-white/80">
-            {t('Capítulo profesional de ACM SIGGRAPH · Colombia', 'ACM SIGGRAPH professional chapter · Colombia')}
-          </span>
           <h1 id="hero-title" className="text-5xl sm:text-7xl font-medium">
             <span>Bogotá</span>
             <br />
-            <span className="grad-text">ACM SIGGRAPH</span>
+            <span className="grad-text"> <b>ACM SIGGRAPH</b> </span>
           </h1>
           <p className="text-lg text-white/85 max-w-xl leading-relaxed">
             {t(

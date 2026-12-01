@@ -21,7 +21,6 @@ export default function CuriositySection() {
     <section className="section-pad" id="nosotros">
       <div className="wrap grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <div className="lg:col-span-7 space-y-6">
-          <span className="tag-pill">{t('Organización ACM SIGGRAPH', 'ACM SIGGRAPH organization')}</span>
           <h2 className="text-4xl sm:text-6xl">
             {t('Tu curiosidad tiene ', 'Your curiosity ')}
             <span className="grad-text">{t('un lugar aquí.', 'belongs here.')}</span>

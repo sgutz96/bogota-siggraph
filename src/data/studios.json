@@ -1,0 +1,27 @@
+
+{
+  "rows": [
+    [
+      { "name": "Pixar", "src": "/assets/ext/Pixar-logo-aacfbc.svg" },
+      { "name": "Disney Animation", "src": "/assets/ext/Walt-Disney-Animation-Studios-Logo-cb990b.svg" },
+      { "name": "DreamWorks", "src": "/assets/ext/DreamWorks-Animation-SKG-logo-5565cf.svg" },
+      { "name": "Sony Imageworks", "src": "/assets/ext/Sony-Pictures-Imageworks-logo-8b7fff.svg" },
+      { "name": "Laika", "src": "/assets/ext/Laika-logo-ca9874.svg" }
+    ],
+    [
+      { "name": "Cartoon Network", "src": "/assets/ext/Cartoon-Network-2010-logo-b158c1.svg" },
+      { "name": "Netflix", "src": "/assets/ext/netflix-2f209a.svg" },
+      { "name": "NASA", "src": "/assets/ext/nasa-bd7628.svg" },
+      { "name": "Blender", "src": "/assets/ext/blender-9ac5db.svg" },
+      { "name": "Epic Games", "src": "/assets/ext/epicgames-5bcd04.svg" }
+    ],
+    [
+      { "name": "Unreal Engine", "src": "/assets/ext/unrealengine-24e8e4.svg" },
+      { "name": "Electronic Arts", "src": "/assets/ext/ea-a2ec93.svg" },
+      { "name": "Riot Games", "src": "/assets/ext/riotgames-669ff9.svg" },
+      { "name": "Ubisoft", "src": "/assets/ext/ubisoft-8d6ba8.svg" },
+      { "name": "Autodesk", "src": "/assets/ext/autodesk-76bf06.svg" },
+      { "name": "Xbox", "src": "/assets/ext/Xbox-logo-282019-29-3d4d72.svg" }
+    ]
+  ]
+}
